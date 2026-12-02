@@ -1,0 +1,14 @@
+{
+  "versionCode": 8,
+  "versionName": "1.5",
+  "apk": "https://gmccmail.github.io/jinbu-data/latest.apk",
+  "size": 1553460,
+  "force": false,
+  "notes": [
+    "版本 1.5",
+    "打卡改为「已办好 / 在办 / 没动 / 不涉及」四种状态",
+    "支持在 App 内直接检查并安装新版本",
+    "修复导出与备份点了没反应的问题"
+  ],
+  "publishedAt": "2026-12-02T08:08:10.876Z"
+}
