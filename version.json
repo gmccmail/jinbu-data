@@ -1,15 +1,15 @@
 {
-  "versionCode": 9,
-  "versionName": "1.6",
+  "versionCode": 10,
+  "versionName": "1.7",
   "apk": "https://gmccmail.github.io/jinbu-data/latest.apk",
-  "size": 1556784,
+  "size": 1558612,
   "force": false,
   "notes": [
-    "版本 1.6",
+    "版本 1.7",
     "打卡后不再跳回页面顶部，停在原来的位置",
     "每条加了「说明」：四种状态各自下一步怎么走、怎么才算闭环",
     "「不涉及」可以直接停推，不再天天推给你，随时能恢复",
     "条目页改为按分类折叠，60 条压成 6 行"
   ],
-  "publishedAt": "2026-12-02T09:16:26.614Z"
+  "publishedAt": "2026-12-08T04:34:49.168Z"
 }
